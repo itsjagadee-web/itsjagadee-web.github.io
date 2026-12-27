@@ -18,10 +18,12 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
 
 body {
   margin: 0;
+  width: 100%;
+  max-width: 100%;
   font-family: var(--font-sans);
   background: var(--bg);
   color: var(--text);
