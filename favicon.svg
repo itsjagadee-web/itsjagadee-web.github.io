@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t d">
+  <title id="t">Jagadee JD Monogram Avatar</title>
+  <desc>Premium midnight black profile picture featuring an electric blue and purple JD monogram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070F"/>
+      <stop offset="55%" stop-color="#0A1026"/>
+      <stop offset="100%" stop-color="#140B2D"/>
+    </linearGradient>
+    <radialGradient id="glowB" cx="24%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#05070F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowP" cx="80%" cy="78%" r="55%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#05070F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glowB)"/>
+  <rect width="512" height="512" fill="url(#glowP)"/>
+
+  <!-- Subtle outer frame -->
+  <circle cx="256" cy="256" r="218" fill="none" stroke="url(#ring)" stroke-width="4" stroke-opacity="0.55"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#1E2A4A" stroke-width="2" stroke-dasharray="10 10"/>
+
+  <!-- Geometric hexagon backdrop -->
+  <polygon points="256,82 406,169 406,343 256,430 106,343 106,169" fill="#0B1020" fill-opacity="0.82" stroke="url(#acc)" stroke-width="3"/>
+
+  <!-- Stylized J -->
+  <path d="M214 162 L214 294 C214 334 186 352 156 346 C140 342 128 332 122 318" fill="none" stroke="url(#acc)" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Stylized D -->
+  <path d="M270 162 L270 344 L314 344 C368 344 398 308 398 253 C398 198 368 162 314 162 Z" fill="none" stroke="#F1F5F9" stroke-width="28" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Accent nodes -->
+  <circle cx="214" cy="162" r="13" fill="#38BDF8"/>
+  <circle cx="270" cy="162" r="10" fill="#A855F7"/>
+  <circle cx="314" cy="344" r="9" fill="#38BDF8"/>
+</svg>
