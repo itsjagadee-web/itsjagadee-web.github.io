@@ -4,7 +4,6 @@ import json
 import os
 import urllib.request
 from collections import Counter
-from datetime import datetime, timezone
 from pathlib import Path
 
 USER = os.environ.get("PROFILE_USER", "itsjagadee-web")
@@ -32,7 +31,6 @@ def main():
         except Exception:
             pass
     data = {
-        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "login": USER,
         "public_repos": user.get("public_repos", len(repos)),
         "followers": user.get("followers", 0),
