@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Project discussions
+    url: https://github.com/itsjagadee-web/itsjagadee-web/discussions
+    about: Ask questions and discuss profile/portfolio topics before opening an issue.

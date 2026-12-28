@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation Hub — Jagadee</title>
+  <meta name="description" content="Central documentation hub for Jagadee's public projects: profile architecture, roadmap, changelog, benchmarks, and community links." />
+  <meta property="og:title" content="Documentation Hub — Jagadee" />
+  <meta property="og:description" content="Public project documentation, architecture, roadmap, and benchmarks." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://itsjagadee-web.github.io/hub.html" />
+  <meta name="theme-color" content="#05070F" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" alt="JD monogram" width="32" height="32" />
+        <span>Jagadee</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#activity">Activity</a></li>
+        <li><a href="hub.html" aria-current="page">Docs Hub</a></li>
+        <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="container" style="padding: 3rem 0 4rem;">
+    <div class="section-head">
+      <span class="eyebrow">DOCUMENTATION HUB</span>
+      <h2>Public project documentation</h2>
+      <p class="muted">Everything published for public repositories, in one place. Private project sources are never linked or described beyond their public summaries.</p>
+    </div>
+
+    <div class="grid-2">
+      <article class="glass-card">
+        <h3>Profile Architecture</h3>
+        <p>How the self-hosted profile automation works — data flow, reliability rules, and security posture.</p>
+        <div class="card-links">
+          <a class="btn btn-primary btn-sm" href="https://github.com/itsjagadee-web/itsjagadee-web/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Read architecture</a>
+        </div>
+      </article>
+      <article class="glass-card">
+        <h3>Roadmap &amp; Changelog</h3>
+        <p>Quarterly goals tracked as GitHub milestones, plus a human-readable history of the profile system.</p>
+        <div class="card-links">
+          <a class="btn btn-primary btn-sm" href="https://github.com/itsjagadee-web/itsjagadee-web/blob/main/docs/ROADMAP.md" target="_blank" rel="noopener noreferrer">Roadmap</a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/itsjagadee-web/itsjagadee-web/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog</a>
+        </div>
+      </article>
+      <article class="glass-card">
+        <h3>Benchmarks &amp; Tests</h3>
+        <p>Measured asset/render performance and the metrics-generator test suite with coverage.</p>
+        <div class="card-links">
+          <a class="btn btn-primary btn-sm" href="https://github.com/itsjagadee-web/itsjagadee-web/blob/main/BENCHMARKS.md" target="_blank" rel="noopener noreferrer">Benchmarks</a>
+        </div>
+      </article>
+      <article class="glass-card">
+        <h3>Community</h3>
+        <p>Questions in Discussions; bugs and features via the issue templates on either public repository.</p>
+        <div class="card-links">
+          <a class="btn btn-primary btn-sm" href="https://github.com/itsjagadee-web/itsjagadee-web/discussions" target="_blank" rel="noopener noreferrer">Discussions</a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/itsjagadee-web/itsjagadee-web/issues/new/choose" target="_blank" rel="noopener noreferrer">New issue</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="muted" style="margin-top: 2rem;">Activity data on the <a href="index.html#activity">main page</a> is generated weekly from public GitHub API data by GitHub Actions and served from this site (<span class="lang-tag">data/github-activity.json</span>).</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Jagadee — MIT licensed portfolio.</span>
+      <span class="muted">Built with GitHub Pages.</span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

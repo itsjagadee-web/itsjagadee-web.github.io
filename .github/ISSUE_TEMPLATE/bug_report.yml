@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a broken link, asset, or rendering problem on the profile or portfolio
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: What is broken?
+      description: Which page/asset, and what happens instead of the expected result?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open ... 2. Click ... 3. Observe ..."
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: URL or asset path
+      placeholder: "https://github.com/itsjagadee-web/... or assets/..."
+  - type: dropdown
+    attributes:
+      label: Browser/device (if rendering-related)
+      options: ["Desktop — Chrome", "Desktop — Firefox/Safari", "Mobile"]

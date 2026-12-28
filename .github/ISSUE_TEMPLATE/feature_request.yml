@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an improvement to the profile, portfolio site, or automation
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why it helps
+      description: Who benefits, and how will success be verified?
+    validations:
+      required: true
